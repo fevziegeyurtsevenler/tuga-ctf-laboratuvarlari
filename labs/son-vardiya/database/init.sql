@@ -121,20 +121,20 @@ INSERT INTO employees (name, role, note) VALUES
 -- 'note' alanı burada YOKTUR; gizli not sadece employees.note içindedir ve
 -- hiçbir profil şablonunda render edilmez.
 INSERT INTO employee_profiles (employee_id, username, department, internal_ext, email, status) VALUES
-    (1,  NULL,           'Genel Müdürlük',        '1001', 'ahmet.yilmaz@novasis.com.tr',   'Aktif'),
-    (2,  'mehmet.kaya',  'Yazılım Geliştirme',    '2114', 'mehmet.kaya@novasis.com.tr',    'Aktif'),
-    (3,  'elif.demir',   'Muhasebe',              '2231', 'elif.demir@novasis.com.tr',     'Aktif'),
-    (4,  NULL,           'Bilgi Teknolojileri',   '2010', 'burak.sahin@novasis.com.tr',    'Aktif'),
-    (5,  NULL,           'İnsan Kaynakları',      '2305', 'zeynep.aydin@novasis.com.tr',   'Aktif'),
-    (6,  NULL,           'Satış',                 '2412', 'cem.ozturk@novasis.com.tr',     'Aktif'),
-    (7,  NULL,           'Pazarlama',             '2450', 'selin.kara@novasis.com.tr',     'Aktif'),
-    (8,  NULL,           'BT Destek',             '2020', 'emre.yildiz@novasis.com.tr',    'Aktif'),
-    (9,  NULL,           'Güvenlik',              '2500', 'deniz.aksoy@novasis.com.tr',    'Aktif'),
-    (10, NULL,           'İnsan Kaynakları',      '2308', 'ayse.celik@novasis.com.tr',     'Aktif'),
-    (11, NULL,           'Muhasebe',              '2235', 'kerem.dogan@novasis.com.tr',    'Aktif'),
-    (12, NULL,           'BT Destek',             '2022', 'mertkaan.sezer@novasis.com.tr', 'Aktif'),
-    (13, NULL,           'Hukuk',                 '2601', 'gizem.arslan@novasis.com.tr',   'Aktif'),
-    (14, NULL,           'Satın Alma',            '2701', 'onur.tekin@novasis.com.tr',     'İzinli');
+    (1,  NULL,           'Genel Müdürlük',        '1001', 'ahmet.yilmaz@novasis.example',   'Aktif'),
+    (2,  'mehmet.kaya',  'Yazılım Geliştirme',    '2114', 'mehmet.kaya@novasis.example',    'Aktif'),
+    (3,  'elif.demir',   'Muhasebe',              '2231', 'elif.demir@novasis.example',     'Aktif'),
+    (4,  NULL,           'Bilgi Teknolojileri',   '2010', 'burak.sahin@novasis.example',    'Aktif'),
+    (5,  NULL,           'İnsan Kaynakları',      '2305', 'zeynep.aydin@novasis.example',   'Aktif'),
+    (6,  NULL,           'Satış',                 '2412', 'cem.ozturk@novasis.example',     'Aktif'),
+    (7,  NULL,           'Pazarlama',             '2450', 'selin.kara@novasis.example',     'Aktif'),
+    (8,  NULL,           'BT Destek',             '2020', 'emre.yildiz@novasis.example',    'Aktif'),
+    (9,  NULL,           'Güvenlik',              '2500', 'deniz.aksoy@novasis.example',    'Aktif'),
+    (10, NULL,           'İnsan Kaynakları',      '2308', 'ayse.celik@novasis.example',     'Aktif'),
+    (11, NULL,           'Muhasebe',              '2235', 'kerem.dogan@novasis.example',    'Aktif'),
+    (12, NULL,           'BT Destek',             '2022', 'mertkaan.sezer@novasis.example', 'Aktif'),
+    (13, NULL,           'Hukuk',                 '2601', 'gizem.arslan@novasis.example',   'Aktif'),
+    (14, NULL,           'Satın Alma',            '2701', 'onur.tekin@novasis.example',     'İzinli');
 
 -- ---- Dokümanlar (IDOR hedefi) ----
 -- mehmet.kaya, "Arşiv" sayfasında yalnızca kendi dokümanlarını (10-14) görür.
