@@ -1,0 +1,8 @@
+services:
+  nazende:
+    build: .
+    container_name: nazende-gisesi
+    ports:
+      # Sadece localhost'a bağlanır (127.0.0.1); lab dışarıya (LAN/internet) açık olmaz.
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped

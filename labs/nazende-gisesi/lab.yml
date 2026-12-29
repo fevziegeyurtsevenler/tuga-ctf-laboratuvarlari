@@ -1,0 +1,22 @@
+# ── TÜGA CTF Laboratuvarı — meta dosyası ──────────────────────────────
+slug: nazende-gisesi             # klasör adıyla AYNI olmalı
+baslik: "Nazende Gişesi"
+alan: Web
+zorluk: Kolay
+yazar: bcaglarr
+senaryo: >
+  Kadife koltukları ve dar fuayesiyle eski bir semt tiyatrosunun bilet gişesi.
+  Belediye bilet satışını internete taşımaya karar vermiş, iş de aceleyle bir
+  stajyere kalmış. Afişte bu haftanın oyunları, vitrinde öğrencilere bir
+  indirim duruyor. Gişe açık, perde kalkmak üzere; bazı kayıtlar belki de
+  olması gerekenden fazlasını anlatıyor.
+zafiyetler:
+  - "Information Disclosure — yetkisiz erişilebilen API ucundan gizli kupon kodlarının ifşası"
+  - "IDOR — loca ve bilet kayıtlarına yetki kontrolü olmadan doğrudan erişim"
+flaglar:
+  - ipucu: "Sayfa kaynağına göz at. Gişe defterindeki kupon listesi nereye bakmanı söylüyor?"
+    sha256: "22f7e0fed1ec17c7abe6969830a11e292001834eb11287472a78d3f0b351f1f0"
+  - ipucu: "Biletlerim seni tek bir bilete götürüyor. Bilet numaraları başka neleri saklıyor olabilir?"
+    sha256: "5c4db477006606ac41b2803920db7bdb3e1bfd06f5768429036d29d865a2dcd7"
+port: 8080
+etiketler: [idor, information-disclosure, flask, web]
